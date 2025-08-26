@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "evt-20250820-0001",
+    "timestamp": "2025-08-20T14:12:56Z",
+    "user": "alice.jensen",
+    "source_ip": "198.51.100.12",
+    "event_type": "MFA_SUCCESS",
+    "auth_method": "FIDO2",
+    "target_resource": "vpn-perimeter-01",
+    "notes": "VPN login"
+  },
+  {
+    "event_id": "evt-20250821-0007",
+    "timestamp": "2025-08-21T09:03:13Z",
+    "user": "bob.patel",
+    "source_ip": "203.0.113.42",
+    "event_type": "MFA_SUCCESS",
+    "auth_method": "TOTP",
+    "target_resource": "azure-console",
+    "notes": "Azure admin console"
+  },
+  {
+    "event_id": "evt-20250824-0013",
+    "timestamp": "2025-08-24T21:27:05Z",
+    "user": "carla.mendez",
+    "source_ip": "198.51.100.77",
+    "event_type": "MFA_FAILURE",
+    "auth_method": "FIDO2",
+    "target_resource": "bastion-proxy-01",
+    "notes": "Failed touch auth"
+  }
+]

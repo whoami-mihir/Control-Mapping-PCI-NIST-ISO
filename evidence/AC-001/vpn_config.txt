@@ -1,0 +1,14 @@
+# PerimeterVPN v5.4 - auth config (sanitized)
+auth-method: RADIUS
+radius-servers:
+  - id: radius1
+    host: 10.10.5.11
+    port: 1812
+    secret: [REDACTED]
+okta-integration:
+  type: RADIUS-OKTA
+  profile: okta-radius-profile-01
+  enforce_mfa: true
+policy:
+  remote-access: require_mfa: true
+  allowed_networks: corporate-office, corporate-vpn

@@ -1,0 +1,4 @@
+control_id,our_control,framework,reference
+AC-001,"Multi-factor authentication is required for all remote network access (VPN, cloud consoles, bastions) and all access to cardholder data environments (CDE).",PCI-DSS,"Req 8.3.2"
+AC-001,"Multi-factor authentication is required for all remote network access (VPN, cloud consoles, bastions) and all access to cardholder data environments (CDE).",NIST-CSF,"PR.AC-7"
+AC-001,"Multi-factor authentication is required for all remote network access (VPN, cloud consoles, bastions) and all access to cardholder data environments (CDE).",ISO-27001,"A.5.17"

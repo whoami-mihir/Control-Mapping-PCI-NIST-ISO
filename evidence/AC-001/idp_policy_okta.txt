@@ -1,0 +1,13 @@
+# Okta Sign-On Policy Export (sanitized)
+Organization: Lancer Security Inc.
+Policy Name: Remote Access - Enforce MFA
+Description: Require MFA for VPN, Cloud Console access, and access to CDE applications.
+Rules:
+ - Rule 1: Applies to network zones: corporate-office, corporate-vpn
+   Actions: Require MFA (primary: WebAuthn / TOTP), Block if missing
+ - Rule 2: Privileged Admins group (IAM-Admins): Always require MFA with FIDO2
+Enrollment:
+ - Self-service enrollment enabled
+ - Recovery: Admin-approved reset; device binding recorded
+Logging:
+ - All MFA success/fail events sent to LancerSIEM endpoint /lancer-siem/mfa

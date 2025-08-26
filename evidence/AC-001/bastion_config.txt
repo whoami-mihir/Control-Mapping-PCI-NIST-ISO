@@ -1,0 +1,5 @@
+# BastionPro 3.2 - session broker config
+sso_provider: okta
+mfa_required: true
+session_recording: enabled
+authorized_groups: [admins, devops, cde-ops]

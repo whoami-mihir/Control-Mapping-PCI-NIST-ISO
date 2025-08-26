@@ -1,0 +1,6 @@
+username,email,department,mfa_enrolled,mfa_method,last_auth_utc
+alice.jensen,alice.jensen@lancersec.example,Engineering,TRUE,FIDO2,2025-08-20T14:12:55Z
+bob.patel,bob.patel@lancersec.example,Finance,TRUE,TOTP,2025-08-21T09:03:12Z
+carla.mendez,carla.mendez@lancersec.example,IT Ops,TRUE,FIDO2,2025-08-24T21:27:02Z
+dylan.hall,dylan.hall@lancersec.example,Third-Party (VendorX),TRUE,TOTP,2025-08-22T16:44:10Z
+eva.singh,eva.singh@lancersec.example,Engineering,FALSE,,2025-07-01T08:11:00Z

@@ -1,0 +1,13 @@
+name: Compliance Quick Check (example)
+on:
+  push:
+    branches: [ main ]
+jobs:
+  compliance-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Run local compliance check
+        run: |
+          bash scripts/local_compliance_check.sh AC-001
